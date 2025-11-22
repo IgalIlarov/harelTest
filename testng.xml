@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd"><suite name="All Test Suite"><test verbose="2" preserve-order="true" name="C:/Users/igali/IdeaProjects/Harel_Test"><classes><class name="tests.BuyInsuranceForVacationTest"><methods><include name="tc01_clickToFirstTimePurchaseButton"/><include name="tc02_selectEurope"/><include name="tc03_clickSelectTravelDates"/><include name="tc04_selectDepartureDate"/><include name="tc05_selectReturnDate"/><include name="tc06_passengerDetails"/></methods></class></classes></test></suite>
